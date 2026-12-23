@@ -5,8 +5,7 @@ Web application security. I hunt bugs on HackerOne and write down the method beh
 ## What is here
 
 - **[writeups](https://github.com/Z-Cypher/writeups)** - real findings: the method, the steps, the outcome. No target names.
-- **[bug-bounty](https://github.com/Z-Cypher/bug-bounty)** - my bug bounty methodology: recon, 24 bug classes, proving impact, reporting.
-- **[pentest](https://github.com/Z-Cypher/pentest)** - pentest notes, one file per test, WSTG-aligned.
+- **[pentest](https://github.com/Z-Cypher/pentest)** - my pentest method: 112 tests, one file each, WSTG-aligned.
 - **[Courses](https://github.com/Z-Cypher/Courses)** - study notes (Arabic) from eWPT, OSCP, eCPPT, eCTHP and eCIR.
 
 ## Writing
