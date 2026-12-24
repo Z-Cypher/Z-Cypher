@@ -1,25 +1,25 @@
-# cypher
+# Mostafa Mohamed
 
-Web application security. I hunt bugs on HackerOne and write down the method behind every finding, not just the result.
+I triage alerts and write down what I found, so the next person can act on it without redoing the work.
 
-## Repositories
+Giza, Egypt · looking for a SOC Analyst L1 role · available immediately, open to 24/7 rotating shifts.
 
-- **[bug-bounty](https://github.com/Z-Cypher/bug-bounty)** - the method I hunt with, in the order I work it: recon, logic bugs, technical bugs, judging a finding, reporting.
-- **[pentest](https://github.com/Z-Cypher/pentest)** - the pentest method as 112 tests, one file each, WSTG-aligned. Use it on a scoped client engagement.
-- **[writeups](https://github.com/Z-Cypher/writeups)** - walkthroughs of real findings: the method, the steps, the outcome. No target names.
-- **[Courses](https://github.com/Z-Cypher/Courses)** - self-study notes (Arabic) from eWPT, OSCP, eCPPT, eCTHP and eCIR.
-- **[Z-Cypher](https://github.com/Z-Cypher/Z-Cypher)** - this profile.
+## What I actually do
 
-## Writing
+**Phishing and email triage.** Five real samples worked end to end: full `Received` chain, From / Return-Path / Reply-To, SPF, DKIM and DMARC, defanged IOCs, attachment hashes, MITRE ATT&CK T1566. I wrote the triage script, and the report keeps the sample it got wrong and why no header rule catches that one.
+→ [phishing-triage](https://github.com/Z-Cypher/phishing-triage)
 
-- [Dead on Arrival: my first SQL injection was hiding in the subdomains everyone filters out](https://z-cypher1337.medium.com/dead-on-arrival-my-first-sql-injection-was-hiding-in-the-subdomains-everyone-filters-out-8a3f63c08580)
-- [How I Discovered 12 Reflected XSS Vulnerabilities Across Multiple Subdomains](https://z-cypher1337.medium.com/how-i-discovered-12-reflected-xss-vulnerabilities-across-12-subdomains-2e6b7bc51004)
+**SIEM and log analysis.** A Splunk Enterprise lab with Windows Server and endpoints, worked on password spraying and brute force: SPL detection queries and Windows Security Event IDs 4624, 4625, 4672 and 4740.
 
-## Track record
+**The offensive side, which is how I learned what the logs look like from the other end.** 45 reports on HackerOne, 5 publicly disclosed, including a time-based blind SQL injection rated Critical, ranked #2 all-time on ION Group's VDP hall of fame, and 12 reflected XSS across 12 subdomains.
+→ [writeups](https://github.com/Z-Cypher/writeups)
 
-Accepted SQL injection, a triaged self-XSS to CSRF chain, and 12 reflected XSS duplicates so far.
+## Notes and method
 
-## Contact
+- [bug-bounty](https://github.com/Z-Cypher/bug-bounty): the hunt, in the order I work it, from recon to the report.
+- [pentest](https://github.com/Z-Cypher/pentest): the same tests arranged as a scoped engagement, 112 files, WSTG-aligned.
+- [Courses](https://github.com/Z-Cypher/Courses): my study notes (Arabic) from eWPT, OSCP, eCPPT, eCTHP and eCIR. No certification claimed for any of them.
 
-- HackerOne: [hackerone.com/z_cypher](https://hackerone.com/z_cypher)
-- Medium: [z-cypher1337.medium.com](https://z-cypher1337.medium.com)
+## Elsewhere
+
+[LinkedIn](https://www.linkedin.com/in/z-cypher1337) · [Medium](https://z-cypher1337.medium.com) · [HackerOne](https://hackerone.com/z_cypher)
