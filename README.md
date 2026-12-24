@@ -12,12 +12,14 @@ Web application security. I hunt bugs on HackerOne and write down the method beh
 
 ## Writing
 
-- [Dead on Arrival: my first SQL injection was hiding in the subdomains everyone filters out](https://medium.com/p/8a3f63c08580)
+- [Dead on Arrival: my first SQL injection was hiding in the subdomains everyone filters out](https://z-cypher1337.medium.com/dead-on-arrival-my-first-sql-injection-was-hiding-in-the-subdomains-everyone-filters-out-8a3f63c08580)
 - [How I Discovered 12 Reflected XSS Vulnerabilities Across Multiple Subdomains](https://z-cypher1337.medium.com/how-i-discovered-12-reflected-xss-vulnerabilities-across-12-subdomains-2e6b7bc51004)
+
+## Track record
+
+Accepted SQL injection, a triaged self-XSS to CSRF chain, and 12 reflected XSS duplicates so far.
 
 ## Contact
 
 - HackerOne: [hackerone.com/z_cypher](https://hackerone.com/z_cypher)
 - Medium: [z-cypher1337.medium.com](https://z-cypher1337.medium.com)
-
-Accepted SQL injection, a triaged self-XSS to CSRF chain, and 12 reflected XSS duplicates so far.
