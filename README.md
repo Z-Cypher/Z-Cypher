@@ -12,7 +12,7 @@ Giza, Egypt · looking for a SOC Analyst L1 role · available immediately, open 
 **SIEM and log analysis.** A Splunk Enterprise lab with Windows Server and endpoints, worked on password spraying and brute force: SPL detection queries and Windows Security Event IDs 4624, 4625, 4672 and 4740.
 
 **The offensive side, which is how I learned what the logs look like from the other end.** 45 reports on HackerOne, 5 publicly disclosed, including a time-based blind SQL injection rated Critical, ranked #2 all-time on ION Group's VDP hall of fame, and 12 reflected XSS across 12 subdomains.
-→ [writeups](https://github.com/Z-Cypher/writeups)
+→ [HackerOne profile](https://hackerone.com/z_cypher)
 
 ## Notes and method
 
