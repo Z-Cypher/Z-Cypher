@@ -11,14 +11,14 @@ If you are hiring for a SOC role, start with [phishing-triage](https://github.co
 **Phishing and email triage.** Five real samples worked end to end: full `Received` chain, From / Return-Path / Reply-To, SPF, DKIM and DMARC, defanged IOCs, attachment hashes, MITRE ATT&CK T1566. I wrote the triage script, and the report keeps the sample it got wrong and why no header rule catches that one.
 → [phishing-triage](https://github.com/Z-Cypher/phishing-triage)
 
-**SIEM and log analysis.** A Splunk Enterprise lab with Windows Server and endpoints, worked on password spraying and brute force: SPL detection queries and Windows Security Event IDs 4624, 4625, 4672 and 4740.
+**SIEM and log analysis.** A Splunk Enterprise lab with Windows Server and endpoints, worked on password spraying and brute force: SPL detection queries and Windows Security Event IDs 4624, 4625, 4672 and 4740. The lab itself is private; the SIEM and SOC side of my notes is public: [eCIR notes](https://github.com/Z-Cypher/Courses/blob/main/05-eCIR.md).
 
 **The offensive side, which is how I learned what the logs look like from the other end.** 131 reports submitted on HackerOne, 45 vulnerabilities found, 45 resolved on ION Group's program, including a time-based blind SQL injection rated Critical. Ranked #2 all-time on ION Group's VDP hall of fame.
 → [HackerOne profile](https://hackerone.com/z_cypher)
 
 ## Method, written down
 
-Three repos with the same idea: the work in the order it actually runs, one file per step, and what counts as proof before anything goes in a report.
+Three repos with the same idea: the work in the order it actually runs, a file per step, phase or topic depending on the repo, and what counts as proof before anything goes in a report.
 
 | Repo | What it is | Size |
 |---|---|---|
