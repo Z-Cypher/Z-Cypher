@@ -13,7 +13,7 @@ If you are hiring for a SOC role, start with [phishing-triage](https://github.co
 
 **SIEM and log analysis.** A Splunk Enterprise lab with Windows Server and endpoints, worked on password spraying and brute force: SPL detection queries and Windows Security Event IDs 4624, 4625, 4672 and 4740. The lab itself is private; the SIEM and SOC side of my notes is public: [eCIR notes](https://github.com/Z-Cypher/Courses/blob/main/05-eCIR.md).
 
-**The offensive side, which is how I learned what the logs look like from the other end.** 131 reports submitted on HackerOne, 45 vulnerabilities found, 45 resolved on ION Group's program, including a time-based blind SQL injection rated Critical. Ranked #2 all-time on ION Group's VDP hall of fame.
+**The offensive side, which is how I learned what the logs look like from the other end.** 131 reports submitted on HackerOne and 45 vulnerabilities found, including a time-based blind SQL injection rated Critical. Ranked #2 on ION Group's Hall of Fame.
 → [HackerOne profile](https://hackerone.com/z_cypher)
 
 ## Method, written down
