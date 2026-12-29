@@ -4,6 +4,8 @@ I triage alerts and write down what I found, so the next person can act on it wi
 
 Giza, Egypt · looking for a SOC Analyst L1 role · available immediately, open to 24/7 rotating shifts.
 
+**Currently:** four write-ups published on Medium, the latest the five-sample phishing triage; next is the Splunk detection write-up.
+
 If you are hiring for a SOC role, start with [phishing-triage](https://github.com/Z-Cypher/phishing-triage): five real samples worked end to end, with the one my script got wrong left in.
 
 ## What I actually do
